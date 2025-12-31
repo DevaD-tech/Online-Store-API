@@ -1,0 +1,46 @@
+<suite name="API TestSuite">
+    <listeners>
+        <listener class-name="utils.ExtentReporter"/>
+    </listeners>
+    <test thread-count="2" name="API Tests">
+            </test>
+        <test name="Product Test">
+        <classes>
+            <class name="testcases.ProductTest"/>
+
+        </classes>
+        </test>
+
+        <test name = "User Test">
+
+        <classes>
+
+            <class name="testcases.UserTest"/>
+
+        </classes>
+
+        </test>
+<test name ="Cart Test">
+        <classes>
+            <class name="testcases.CartTests"/>
+
+        </classes>
+</test>
+
+        <test name = "login test">
+        <classes>
+
+            <class name="testcases.LoginTest"/>
+        </classes>
+
+    </test>
+
+    <test name = "schema test">
+        <classes>
+
+            <class name="testcases.SchemaTests"/>
+        </classes>
+
+    </test>
+
+</suite>
